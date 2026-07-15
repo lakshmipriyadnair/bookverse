@@ -1,0 +1,33 @@
+.card{
+
+    transition:.3s;
+
+    border:none;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card img{
+
+    object-fit:cover;
+
+}
+
+.card h4{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.btn{
+
+    border-radius:10px;
+
+}

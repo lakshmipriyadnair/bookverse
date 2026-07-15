@@ -1,0 +1,25 @@
+.hero{
+
+    padding:80px 0;
+
+}
+
+.hero img{
+
+    max-height:450px;
+
+    object-fit:cover;
+
+}
+
+.card{
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}

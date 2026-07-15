@@ -1,0 +1,47 @@
+<div class="container py-5">
+
+<h2 class="mb-4">
+
+ My Favorite Books
+
+</h2>
+
+<div class="row">
+
+@for(book of favorites; track book.key){
+
+<div class="col-md-3 mb-4">
+
+<div class="card h-100">
+
+<img
+[src]="'https://covers.openlibrary.org/b/id/'+book.cover_i+'-L.jpg'"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>
+
+{{book.title}}
+
+</h5>
+
+<button
+class="btn btn-danger w-100"
+(click)="remove(book.key)">
+
+Remove
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+}
+
+</div>
+
+</div>
